@@ -1,0 +1,5 @@
+{
+  "name": "PRD Prompt Generator",
+  "description": "An application to help users generate structured and comprehensive prompts for creating Product Requirements Documents (PRDs) using AI.",
+  "requestFramePermissions": []
+}
